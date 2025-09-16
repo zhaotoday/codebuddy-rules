@@ -1,0 +1,2 @@
+# codebuddy-rules
+CodeBuddy Rules
